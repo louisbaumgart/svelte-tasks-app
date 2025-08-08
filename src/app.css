@@ -80,6 +80,9 @@ button:focus-visible {
 button.removeButton{
   width: 100%;
 }
+button.filter-button-selected {
+  outline: 4px auto -webkit-focus-ring-color;
+}
 
 .done {
     text-decoration: line-through;
@@ -95,6 +98,12 @@ div.task-card {
   border-radius: 8px;
   border: 1px solid transparent;
   padding: 0.6em 1.2em;
+}
+
+div.task-filters {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
 }
 
 div.task-title-chechbox {
