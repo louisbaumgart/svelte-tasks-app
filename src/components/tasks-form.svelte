@@ -1,8 +1,12 @@
 <script lang="ts">
     let newTask = $state("");
 
-    let {addTask}: {
+    let {
+        addTask,
+        importTasks
+    }: {
         addTask: (newTask: string) => void;
+        importTasks : () => void;
     } = $props()
 
     function formSubmitted(e: SubmitEvent){
@@ -18,7 +22,10 @@
         <input name="newTask" bind:value={newTask}/>
     </label>
     <div class="button-container">
-        <button name="Task">
+        <button name="importTasks" type="button" onclick={() => importTasks()}>
+            Import tasks
+        </button>
+        <button name="addTask">
             Add task
         </button>
     </div>

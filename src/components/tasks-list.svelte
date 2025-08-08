@@ -4,11 +4,13 @@
     let {
         tasks,
         toggleDone,
-        removeTask
+        removeTask,
+        exportTasks
     }: {
         tasks: Task[];
         toggleDone: (task: Task) => void;
         removeTask: (task: Task) => void;
+        exportTasks: () => void;
     } = $props()
 </script>
 
@@ -26,4 +28,11 @@
             </button>
         </div>
     {/each}
+    {#if tasks.length > 0}
+        <div class="button-container">
+            <button name="exportTasks" onclick={() => exportTasks()}>
+                Export tasks
+            </button>
+        </div>
+    {/if}
 </section>
